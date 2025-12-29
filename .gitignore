@@ -240,6 +240,8 @@ parakeet-example/parakeet-models/
 whisper-example/whisper-models/
 test-transcription/
 canary-example/canary-models/
+canary-1b-flash/
+canary-1b-flash-extracted/
 
 # Model file patterns
 *.nemo
